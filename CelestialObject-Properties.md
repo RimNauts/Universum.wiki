@@ -3,7 +3,7 @@ File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.
 | Name                        | Data Type                 | Default Value      | Description                                           |
 |-----------------------------|---------------------------|--------------------|-------------------------------------------------------|
 | celestialObjectClass        | Type                      | null               | Specifies the class type for celestial objects.       |
-| namePackDefName             | string                    | null               | Identifier for the name pack definition.              |
+| namePackDefName ([wiki page](NamePack-Properties))             | string                    | null               | Identifier for the name pack definition.              |
 | scalePercentageBetween      | Vector2                   | (1.0, 1.0)         | Percentage range of scales based on the orbiting celestial object. |
 | speedPercentageBetween      | Vector2                   | (1.0, 1.0)         | Percentage range of movement speeds based on the orbiting celestial object. |
 | orbitPathOffsetPercentage   | float                     | 1.0                | Percentage offset for the orbit path relative to the celestial object it orbits. |
