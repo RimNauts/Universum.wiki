@@ -1,4 +1,4 @@
-File: [Defs/ObjectHolder.cs](Source/Universum/Universum/Defs/ObjectHolder.cs)
+File: [Defs/ObjectHolder.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/ObjectHolder.cs)
 
 | Name             | Data Type             | Default Value               | Description                                           |
 |------------------|-----------------------|-----------------------------|-------------------------------------------------------|
