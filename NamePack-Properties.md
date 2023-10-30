@@ -1,4 +1,4 @@
-File: [Defs/NamePack.cs](Source/Universum/Universum/Defs/NamePack.cs)
+File: [Defs/NamePack.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/NamePack.cs)
 
 | Name    | Data Type      | Default Value | Description                                                       |
 |---------|----------------|---------------|-------------------------------------------------------------------|
