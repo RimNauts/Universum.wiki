@@ -1,4 +1,4 @@
-[Source/Universum/Universum/Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.cs)
+File: [Source/Universum/Universum/Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.cs)
 
 | Name                        | Data Type                 | Default Value      | Description                                           |
 |-----------------------------|---------------------------|--------------------|-------------------------------------------------------|
@@ -15,6 +15,6 @@
 | spinRotationSpeedBetween    | Vector2                   | (0.0, 0.0)         | Range of rotation speeds for the object's spin.        |
 | inclinationAngleBetween     | Vector2                   | (0.0, 0.0)         | Range for the inclination angle of the object.         |
 | objectHolder                | ObjectHolder              | null               | Holds the associated object for the celestial body.    |
-| components                  | List<Component>           | null               | List of components associated with the celestial object. |
+| components                  | List(Component)           | null               | List of components associated with the celestial object. |
 | shape                       | Shape                     | null               | Shape of the celestial object.                         |
 | icon                        | Icon                      | null               | Icon representation of the celestial object.           |
