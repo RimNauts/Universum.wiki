@@ -1,8 +1,8 @@
-File: [Source/Universum/Universum/Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.cs)
+File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.cs)
 
 | Name                        | Data Type                 | Default Value      | Description                                           |
 |-----------------------------|---------------------------|--------------------|-------------------------------------------------------|
-| celestialObjectClass        | Type                      | null               | Specifies the class type for celestial objects.       |
+| celestialObjectClass        | Type                      | null               | Specifies the class type for the celestial object.    |
 | namePackDefName             | string                    | null               | Name pack definition identifier.                       |
 | scalePercentageBetween      | Vector2                   | (1.0, 1.0)         | Range of scale percentages for the object.             |
 | speedPercentageBetween      | Vector2                   | (1.0, 1.0)         | Range of speed percentages for the object's movement.  |
