@@ -1,3 +1,5 @@
+File: [Defs/Component.cs](Source/Universum/Universum/Defs/Component.cs)
+
 | Name               | Data Type    | Default Value       | Description                                                           |
 |--------------------|--------------|---------------------|-----------------------------------------------------------------------|
 | componentClass     | Type         | null | Specifies the class type for the object component.                    |
