@@ -17,5 +17,5 @@ File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.
 | objectHolder ([wiki page](ObjectHolder-Properties))                | ObjectHolder              | null               | Container for the associated object of the celestial body. |
 | components ([wiki page](Component-Properties))                  | List(Component)           | null               | List containing components related to the celestial object. |
 | shape ([wiki page](Shape-Properties))                       | Shape                     | null               | Describes the shape of the celestial object.          |
-| icon                        | Icon                      | null               | Represents the celestial object as an icon.           |
+| icon ([wiki page](Icon-Properties))                        | Icon                      | null               | Represents the celestial object as an icon.           |
 
