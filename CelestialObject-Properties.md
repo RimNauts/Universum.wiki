@@ -14,7 +14,7 @@ File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.
 | axialAngleBetween           | Vector2                   | (0.0, 0.0)         | Range within which the axial angle will be randomly chosen. |
 | spinRotationSpeedBetween    | Vector2                   | (0.0, 0.0)         | Range within which the object's spin rotation speed will be randomly chosen. |
 | inclinationAngleBetween     | Vector2                   | (0.0, 0.0)         | Range within which the inclination angle will be randomly chosen. |
-| objectHolder                | ObjectHolder              | null               | Container for the associated object of the celestial body. |
+| objectHolder ([wiki page](ObjectHolder-Properties))                | ObjectHolder              | null               | Container for the associated object of the celestial body. |
 | components                  | List(Component)           | null               | List containing components related to the celestial object. |
 | shape                       | Shape                     | null               | Describes the shape of the celestial object.          |
 | icon                        | Icon                      | null               | Represents the celestial object as an icon.           |
