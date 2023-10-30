@@ -16,6 +16,6 @@ File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.
 | inclinationAngleBetween     | Vector2                   | (0.0, 0.0)         | Range within which the inclination angle will be randomly chosen. |
 | objectHolder ([wiki page](ObjectHolder-Properties))                | ObjectHolder              | null               | Container for the associated object of the celestial body. |
 | components ([wiki page](Component-Properties))                  | List(Component)           | null               | List containing components related to the celestial object. |
-| shape                       | Shape                     | null               | Describes the shape of the celestial object.          |
+| shape ([wiki page](Shape-Properties))                       | Shape                     | null               | Describes the shape of the celestial object.          |
 | icon                        | Icon                      | null               | Represents the celestial object as an icon.           |
 
