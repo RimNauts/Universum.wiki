@@ -1,4 +1,4 @@
-File: [Defs/Component.cs](Source/Universum/Universum/Defs/Component.cs)
+File: [Defs/Component.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/Component.cs)
 
 | Name               | Data Type    | Default Value       | Description                                                           |
 |--------------------|--------------|---------------------|-----------------------------------------------------------------------|
