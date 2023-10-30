@@ -3,7 +3,7 @@ File: [Defs/Component.cs](Source/Universum/Universum/Defs/Component.cs)
 | Name               | Data Type    | Default Value       | Description                                                           |
 |--------------------|--------------|---------------------|-----------------------------------------------------------------------|
 | componentClass     | Type         | null | Specifies the class type for the object component.                    |
-| materialDefName    | string       | null                | Name of the material definition associated with the component.        |
+| materialDefName ([wiki page](Material-Properties))    | string       | null                | Name of the material definition associated with the component.        |
 | offSet             | Vector3      | (0.0, 0.0, 0.0)        | Positional offset of the component.                                   |
 | color              | Color        | (255, 255, 255)         | Color applied to the component.                                       |
 | hideAtMinAltitude  | float        | float.MaxValue      | Minimum altitude at which the component is hidden.                    |
