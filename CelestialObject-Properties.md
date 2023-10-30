@@ -1,4 +1,4 @@
-File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.cs)
+File: [Defs/CelestialObject.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/CelestialObject.cs)
 
 | Name                        | Data Type                 | Default Value      | Description                                           |
 |-----------------------------|---------------------------|--------------------|-------------------------------------------------------|
