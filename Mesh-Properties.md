@@ -1,4 +1,4 @@
-File: [Defs/Mesh.cs](Source/Universum/Universum/Defs/Mesh.cs)
+File: [Defs/Mesh.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/Mesh.cs)
 
 | Name                 | Data Type      | Default Value     | Description                                                         |
 |----------------------|----------------|-------------------|---------------------------------------------------------------------|
