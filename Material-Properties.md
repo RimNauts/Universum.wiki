@@ -7,4 +7,4 @@ File: [Defs/Material.cs](Source/Universum/Universum/Defs/Material.cs)
 | color             | Color                          | (255, 255, 255)                                          | Color applied to the material.                                        |
 | renderQueue       | int                            | 3550 | Rendering order of the material in the scene.                         |
 | bumpMap           | string                         | null                                                  | Path to the bump map used to give the material a 3D appearance.       |
-| shaderProperties  | List<ShaderProperties>         | null                          | List of properties related to the shader used by the material.        |
+| shaderProperties ([wiki page](Shader-Properties))  | List(ShaderProperties)         | null                          | List of properties related to the shader used by the material.        |
