@@ -10,7 +10,7 @@ File: [Defs/CelestialObject.cs](https://github.com/RimNauts/Universum/blob/main/
 | orbitSpreadBetween          | Vector2                   | (1.0, 1.0)         | Range within which the orbit spread will be randomly chosen. |
 | yOffsetBetween              | Vector2                   | (0.0, 0.0)         | Random Y-offset range for the object's position.      |
 | orbitEccentricityBetween    | Vector2                   | (0.0, 0.0)         | Range within which the orbit's eccentricity will be randomly chosen. |
-| orbitDirection              | OrbitDirection            | LEFT               | Specifies the direction of the orbit (either left or right). |
+| orbitDirection              | OrbitDirection            | LEFT               | Specifies the direction of the orbit (either LEFT, RIGHT, or RANDOM). |
 | axialAngleBetween           | Vector2                   | (0.0, 0.0)         | Range within which the axial angle will be randomly chosen. |
 | spinRotationSpeedBetween    | Vector2                   | (0.0, 0.0)         | Range within which the object's spin rotation speed will be randomly chosen. |
 | inclinationAngleBetween     | Vector2                   | (0.0, 0.0)         | Range within which the inclination angle will be randomly chosen. |
