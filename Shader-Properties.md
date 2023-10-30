@@ -1,4 +1,4 @@
-File: [Defs/ShaderProperties.cs](Source/Universum/Universum/Defs/ShaderProperties.cs)
+File: [Defs/ShaderProperties.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/ShaderProperties.cs)
 
 | Name              | Data Type  | Default Value | Description                                                                                       |
 |-------------------|------------|---------------|---------------------------------------------------------------------------------------------------|
