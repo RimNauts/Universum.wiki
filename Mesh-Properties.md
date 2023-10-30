@@ -12,4 +12,4 @@ File: [Defs/Mesh.cs](Source/Universum/Universum/Defs/Mesh.cs)
 | minElevationColor    | Color?         | null              | Optional color for the minimum elevation on the mesh.               |
 | craterDepth          | float          | 0.0   | Depth of any craters on the mesh.                                   |
 | craterRimHeight      | float          | 0.0   | Height of the rim of any craters on the mesh.                       |
-| noiseLayers          | List(Noise)    | null | List of noise layers used to generate variations on the mesh.       |
+| noiseLayers ([wiki page](Noise-Properties))          | List(Noise)    | null | List of noise layers used to generate variations on the mesh.       |
