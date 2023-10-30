@@ -2,19 +2,20 @@ File: [Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.
 
 | Name                        | Data Type                 | Default Value      | Description                                           |
 |-----------------------------|---------------------------|--------------------|-------------------------------------------------------|
-| celestialObjectClass        | Type                      | null               | Specifies the class type for the celestial object.    |
-| namePackDefName             | string                    | null               | Name pack definition identifier.                       |
-| scalePercentageBetween      | Vector2                   | (1.0, 1.0)         | Range of scale percentages for the object.             |
-| speedPercentageBetween      | Vector2                   | (1.0, 1.0)         | Range of speed percentages for the object's movement.  |
-| orbitPathOffsetPercentage   | float                     | 1.0                | Percentage offset for the orbit path.                  |
-| orbitSpreadBetween          | Vector2                   | (1.0, 1.0)         | Range for the spread of the orbit.                     |
-| yOffsetBetween              | Vector2                   | (0.0, 0.0)         | Y-offset range for the object's position.              |
-| orbitEccentricityBetween    | Vector2                   | (0.0, 0.0)         | Range for the eccentricity of the orbit.               |
-| orbitDirection              | OrbitDirection            | LEFT               | Direction of the orbit (left or right).                |
-| axialAngleBetween           | Vector2                   | (0.0, 0.0)         | Range for the axial angle of the object.               |
-| spinRotationSpeedBetween    | Vector2                   | (0.0, 0.0)         | Range of rotation speeds for the object's spin.        |
-| inclinationAngleBetween     | Vector2                   | (0.0, 0.0)         | Range for the inclination angle of the object.         |
-| objectHolder                | ObjectHolder              | null               | Holds the associated object for the celestial body.    |
-| components                  | List(Component)           | null               | List of components associated with the celestial object. |
-| shape                       | Shape                     | null               | Shape of the celestial object.                         |
-| icon                        | Icon                      | null               | Icon representation of the celestial object.           |
+| celestialObjectClass        | Type                      | null               | Specifies the class type for celestial objects.       |
+| namePackDefName             | string                    | null               | Identifier for the name pack definition.              |
+| scalePercentageBetween      | Vector2                   | (1.0, 1.0)         | Percentage range of scales based on the orbiting celestial object. |
+| speedPercentageBetween      | Vector2                   | (1.0, 1.0)         | Percentage range of movement speeds based on the orbiting celestial object. |
+| orbitPathOffsetPercentage   | float                     | 1.0                | Percentage offset for the orbit path relative to the celestial object it orbits. |
+| orbitSpreadBetween          | Vector2                   | (1.0, 1.0)         | Range within which the orbit spread will be randomly chosen. |
+| yOffsetBetween              | Vector2                   | (0.0, 0.0)         | Random Y-offset range for the object's position.      |
+| orbitEccentricityBetween    | Vector2                   | (0.0, 0.0)         | Range within which the orbit's eccentricity will be randomly chosen. |
+| orbitDirection              | OrbitDirection            | LEFT               | Specifies the direction of the orbit (either left or right). |
+| axialAngleBetween           | Vector2                   | (0.0, 0.0)         | Range within which the axial angle will be randomly chosen. |
+| spinRotationSpeedBetween    | Vector2                   | (0.0, 0.0)         | Range within which the object's spin rotation speed will be randomly chosen. |
+| inclinationAngleBetween     | Vector2                   | (0.0, 0.0)         | Range within which the inclination angle will be randomly chosen. |
+| objectHolder                | ObjectHolder              | null               | Container for the associated object of the celestial body. |
+| components                  | List(Component)           | null               | List containing components related to the celestial object. |
+| shape                       | Shape                     | null               | Describes the shape of the celestial object.          |
+| icon                        | Icon                      | null               | Represents the celestial object as an icon.           |
+
