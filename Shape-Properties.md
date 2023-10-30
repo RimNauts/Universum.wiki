@@ -1,4 +1,4 @@
-File: [Defs/Shape.cs](Source/Universum/Universum/Defs/Shape.cs)
+File: [Defs/Shape.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/Shape.cs)
 
 | Name   | Data Type       | Default Value           | Description                                |
 |--------|-----------------|-------------------------|--------------------------------------------|
