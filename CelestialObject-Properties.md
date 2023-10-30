@@ -1,3 +1,5 @@
+[Source/Universum/Universum/Defs/CelestialObject.cs](Source/Universum/Universum/Defs/CelestialObject.cs)
+
 | Name                        | Data Type                 | Default Value      | Description                                           |
 |-----------------------------|---------------------------|--------------------|-------------------------------------------------------|
 | celestialObjectClass        | Type                      | null               | Specifies the class type for celestial objects.       |
