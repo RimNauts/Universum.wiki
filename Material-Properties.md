@@ -1,4 +1,4 @@
-File: [Defs/Material.cs](Source/Universum/Universum/Defs/Material.cs)
+File: [Defs/Material.cs](https://github.com/RimNauts/Universum/blob/main/Source/Universum/Universum/Defs/Material.cs)
 
 | Name              | Data Type                      | Default Value                                         | Description                                                           |
 |-------------------|--------------------------------|-------------------------------------------------------|-----------------------------------------------------------------------|
